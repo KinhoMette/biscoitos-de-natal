@@ -16,7 +16,7 @@ Página de vendas estática (HTML, CSS e JavaScript puros, sem build).
 |---|---|
 | Link de pagamento (oferta principal) | `script.js`, constante `CHECKOUT_URL` no topo |
 | Meta Pixel | `index.html`, bloco comentado no `<head>` |
-| Imagem do topo (mockup do guia) | `images/capa-guia.jpg` (quadrada, 1:1) |
+| Imagem do topo (capa do guia) | `images/guia-capa.jpg` (retrato, 2:3) |
 | Foto dos biscoitos | `images/biscoitos-natal.jpg` (4:3) |
 | Fotos dos depoimentos (opcional) | `assets/depoimento-1.jpg` a `depoimento-3.jpg` (quadradas) |
 
